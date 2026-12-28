@@ -1,0 +1,66 @@
+{
+  "status": "SIMULATED",
+  "reactor": {
+    "volume_m3": 0.030536280592892786,
+    "electrode_area_m2": 0.015393804002589988,
+    "electrode_gap_m": 0.06,
+    "matching_network": "idealized"
+  },
+  "plasma": {
+    "electron_density_m3": 3.0000000000000004e+16,
+    "electron_temperature_eV": 1.2249532985001579,
+    "plasma_frequency_Hz": 1555150017.85293,
+    "collision_frequency_Hz": 169002645.3742648,
+    "diagnostics": {
+      "model": "reduced global surrogate",
+      "power_W": 125.0,
+      "pressure_Pa": 0.06999999999999999,
+      "collision_model": "approximate"
+    }
+  },
+  "sensor": {
+    "resonance_Hz": 2004875000.0,
+    "quality_factor": 64.49579006418902,
+    "resonance_shift_Hz": 4875000.0,
+    "diagnostics": {
+      "plasma_permittivity_real": 0.39966379031092003,
+      "plasma_permittivity_imag": 0.05072920377570694,
+      "sheath_thickness_m": 4.7502701238337613e-05,
+      "sheath_factor": 0.99526099456546,
+      "continuous_resonance_Hz": 2005974912.131288,
+      "tungsten_fouling_fraction": 0.0,
+      "ideal_maximum_power_sum": 0.9999882114648736,
+      "ideal_passivity_check": true,
+      "measurement_noise_std_db": 0.02,
+      "noise_added_to_both_ports": true,
+      "simulated": true,
+      "gas_identification": false
+    }
+  },
+  "inversion": {
+    "electron_density_m3": 3.0000000071519428e+16,
+    "objective": 2.163299194528182e-17,
+    "success": true,
+    "gas_composition": {
+      "Ar": 1.0
+    },
+    "collision_frequency_Hz": 169002645.3742648,
+    "sheath_factor": 0.99526099456546,
+    "film_resonance_fractional_shift": -0.0,
+    "measured_frequency_Hz": 2005974912.131288,
+    "uncertainty_note": "Conditional one-parameter fit using the sensor's forward model. Assumes collision frequency, sheath factor and film shift are known; excludes their uncertainties."
+  },
+  "reference_interval_comparison": {
+    "density_in_reference_range": true,
+    "temperature_in_reference_range": true,
+    "power_in_reference_range": true,
+    "argon_only": true,
+    "all_checks_pass": true,
+    "status": "simulated interval comparison; not experimental validation"
+  },
+  "fluid_validity_screening": null,
+  "gas_composition": {
+    "Ar": 1.0
+  },
+  "scientific_status": "Reduced-order simulation; not experimentally validated."
+}

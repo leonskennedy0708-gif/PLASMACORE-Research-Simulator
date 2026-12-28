@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plasmacore-research-simulator"
+version = "0.1.0"
+description = "Reduced-order RF plasma reactor and ceramic microwave sensor simulator"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2.0", "matplotlib>=3.7", "PyYAML>=6.0", "scikit-learn>=1.3"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["core*", "reactor*", "plasma*", "sensor_chip*", "results*", "model3d*", "visualization*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "reactor/tests", "plasma/tests", "sensor_chip/tests", "results/tests", "visualization/tests"]

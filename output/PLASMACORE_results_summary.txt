@@ -1,0 +1,39 @@
+PLASMACORE-01 | SIMULATION RESULTS SUMMARY
+=================================================================
+
+EXPERIMENT 01: DENSITY SENSITIVITY
+-----------------------------------------------------------------
+Input density: 1.000e+16 m^-3 | Recovered: 1.000e+16 m^-3 | Error: 2.32775e-05% | Resonance: 2.001985 GHz | Q: 65.930
+Input density: 3.000e+16 m^-3 | Recovered: 3.000e+16 m^-3 | Error: 2.38398e-07% | Resonance: 2.005975 GHz | Q: 64.496
+Input density: 5.000e+16 m^-3 | Recovered: 5.000e+16 m^-3 | Error: 1.67465e-06% | Resonance: 2.009969 GHz | Q: 63.122
+Input density: 7.000e+16 m^-3 | Recovered: 7.000e+16 m^-3 | Error: 1.27312e-05% | Resonance: 2.013964 GHz | Q: 61.805
+Input density: 1.000e+17 m^-3 | Recovered: 1.000e+17 m^-3 | Error: 2.68316e-05% | Resonance: 2.019959 GHz | Q: 59.928
+
+EXPERIMENT 02: SENSOR ROBUSTNESS
+-----------------------------------------------------------------
+The following values are averages across the three collision multipliers. Each original condition contains 20 repetitions.
+Density: 1.000e+16 m^-3 | Noise: 0.02 dB | Mean signed error: -0.640% | Mean CV: 8.725% | Mean resonance SD: 171582.2 Hz
+Density: 1.000e+16 m^-3 | Noise: 0.05 dB | Mean signed error: 2.906% | Mean CV: 29.419% | Mean resonance SD: 596797.3 Hz
+Density: 1.000e+16 m^-3 | Noise: 0.10 dB | Mean signed error: 0.919% | Mean CV: 60.321% | Mean resonance SD: 1161191.7 Hz
+Density: 3.000e+16 m^-3 | Noise: 0.02 dB | Mean signed error: -0.010% | Mean CV: 4.564% | Mean resonance SD: 271163.7 Hz
+Density: 3.000e+16 m^-3 | Noise: 0.05 dB | Mean signed error: 2.511% | Mean CV: 9.607% | Mean resonance SD: 585796.9 Hz
+Density: 3.000e+16 m^-3 | Noise: 0.10 dB | Mean signed error: -2.731% | Mean CV: 20.837% | Mean resonance SD: 1197381.6 Hz
+Density: 5.000e+16 m^-3 | Noise: 0.02 dB | Mean signed error: 0.079% | Mean CV: 2.971% | Mean resonance SD: 294829.2 Hz
+Density: 5.000e+16 m^-3 | Noise: 0.05 dB | Mean signed error: -1.149% | Mean CV: 6.518% | Mean resonance SD: 638827.0 Hz
+Density: 5.000e+16 m^-3 | Noise: 0.10 dB | Mean signed error: -0.650% | Mean CV: 12.813% | Mean resonance SD: 1261568.3 Hz
+Density: 7.000e+16 m^-3 | Noise: 0.02 dB | Mean signed error: 0.143% | Mean CV: 1.343% | Mean resonance SD: 186229.6 Hz
+Density: 7.000e+16 m^-3 | Noise: 0.05 dB | Mean signed error: -0.063% | Mean CV: 5.075% | Mean resonance SD: 701044.7 Hz
+Density: 7.000e+16 m^-3 | Noise: 0.10 dB | Mean signed error: 0.186% | Mean CV: 7.732% | Mean resonance SD: 1072619.7 Hz
+Density: 1.000e+17 m^-3 | Noise: 0.02 dB | Mean signed error: -0.197% | Mean CV: 1.142% | Mean resonance SD: 225762.6 Hz
+Density: 1.000e+17 m^-3 | Noise: 0.05 dB | Mean signed error: 0.355% | Mean CV: 4.241% | Mean resonance SD: 842301.7 Hz
+Density: 1.000e+17 m^-3 | Noise: 0.10 dB | Mean signed error: 1.395% | Mean CV: 7.448% | Mean resonance SD: 1493519.0 Hz
+
+SCIENTIFIC LIMITATIONS
+-----------------------------------------------------------------
+1. Results are from a reduced-order numerical simulation.
+2. They are not experimental or laboratory measurements.
+3. Experiment 01 uses known model parameters for inversion.
+4. Experiment 02 assumes collision frequency and sheath factor are known to the inversion process.
+5. Experiment 02 contains 20 repetitions per original condition.
+6. Averaging signed errors across collision multipliers can hide positive and negative biases.
+7. These results do not establish experimentally validated sensor accuracy or detection limits.

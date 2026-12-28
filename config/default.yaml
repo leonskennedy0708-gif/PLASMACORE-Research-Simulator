@@ -1,0 +1,77 @@
+
+project:
+  name: PLASMACORE-01 Research Simulator
+  random_seed: 42
+  output_directory: output
+
+reactor:
+  chamber:
+    diameter_m: 0.36
+    height_m: 0.30
+    wall_thickness_m: 0.008
+
+  electrodes:
+    radius_m: 0.07
+    gap_m: 0.06
+    bottom_z_m: 0.02
+
+  rf:
+    frequency_Hz: 13560000
+    power_W: 125
+    maximum_power_W: 600
+
+  dc:
+    voltage_V: 0
+    maximum_voltage_V: 2000
+    maximum_current_A: 1
+
+  vacuum:
+    pressure_mbar: 0.0007
+    base_pressure_mbar: 0.000002
+    pump_speed_m3_s: 0.05
+
+  gas:
+    composition:
+      Ar: 1.0
+
+plasma:
+  electron_density_initial_m3: 3.0e+16
+  electron_temperature_initial_eV: 1.2
+
+  fluid:
+    radial_cells: 61
+    axial_cells: 51
+
+sensor:
+  material: alumina
+  centre_frequency_Hz: 2.0e+9
+  frequency_min_Hz: 1.0e+8
+  frequency_max_Hz: 5.0e+9
+  points: 1601
+  unloaded_Q: 100
+  external_Q: 200
+  filling_factor: 0.01
+  temperature_C: 25
+  noise_std_db: 0.02
+  collision_frequency_Hz: 1.0e+8
+
+  fouling:
+    tungsten_thickness_m: 0
+    mitigation_enabled: true
+
+simulation:
+  duration_s: 2.0
+  time_step_s: 0.02
+
+reference:
+  electron_density_m3: [2.0e+16, 5.1e+16]
+  electron_temperature_eV: [1.0, 1.5]
+  rf_power_W: [100, 150]
+  gas: Ar
+
+model3d:
+  enabled: true
+  export_step: true
+
+visualization:
+  dpi: 250
